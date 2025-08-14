@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import { useSearchParams } from 'next/navigation'
 import Link from 'next/link'
-import Image from 'next/image'
+import ImageWithFallback from '../../components/ImageWithFallback'
 
 export default function SearchPage() {
   const searchParams = useSearchParams()
@@ -214,7 +214,7 @@ export default function SearchPage() {
                       <div className="p-6">
                         <div className="flex gap-4">
                           <div className="w-24 h-24 flex-shrink-0 relative rounded-lg overflow-hidden">
-                            <Image
+                            <ImageWithFallback
                               src={result.image}
                               alt={result.title}
                               fill

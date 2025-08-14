@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import Image from 'next/image'
+import ImageWithFallback from './ImageWithFallback'
 
 export default function FeaturedLanguages() {
   const languages = [
@@ -80,7 +80,7 @@ export default function FeaturedLanguages() {
             >
               {/* Background Image */}
               <div className="relative h-48 overflow-hidden">
-                <Image
+                <ImageWithFallback
                   src={language.image}
                   alt={`${language.name} programming`}
                   fill
